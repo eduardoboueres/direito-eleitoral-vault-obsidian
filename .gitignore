@@ -1,0 +1,23 @@
+# Generated artifacts — reproducible on demand
+/outputs/
+
+# Obsidian workspace state (local, not shared)
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/workspaces.json
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+~$*
+
+# Editor
+.vscode/
+*.swp
+*.swo
